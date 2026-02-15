@@ -1,0 +1,28 @@
+﻿# Environnement virtuel
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Fichiers de configuration sensibles
+.env
+*.env
+
+# Dossiers de données et index
+faiss_index/
+data/*.pdf
+!data/.gitkeep
+
+# Cache et fichiers temporaires
+.streamlit/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers Python cache
+*.pyc
+*.pyo
+*.pyd
